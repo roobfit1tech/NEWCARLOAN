@@ -1,7 +1,8 @@
-package com.example.myapplication
+package com.example.myapplication.todolistapp
 
 import androidx.compose.runtime.mutableStateListOf
 import androidx.lifecycle.ViewModel
+import com.example.myapplication.Task
 
 class ToDoViewModel : ViewModel() {
 
